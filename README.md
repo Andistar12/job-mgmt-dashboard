@@ -36,3 +36,27 @@ My full thoughts are in `ai-prompts/requirements/technical_requirements.md` and 
 * `make build` to build everything
 * `make up` to bring services up. UI is available on localhost:3000
 * `make test` runs backend, frontend, E2E tests
+
+## Project Structure
+
+```
+job-mgmt-dashboard/
+├── backend/              # Django application
+│   ├── jobs/             # App code
+│   ├── django_project/   # Django project
+│   └── manage.py
+├── frontend/             # React application
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   └── utils/
+│   └── tests/e2e/        # Playwright E2E tests
+├── ai-prompts/           # AI prompts and architecture
+│   ├── architecture/
+│   ├── prompts/
+│   ├── requirements/
+│   └── user-stories/
+├── docker-compose.yml
+├── Makefile
+└── README.md
+```
