@@ -1,0 +1,21 @@
+dist
+.git
+.DS_Store
+
+# Testing files
+**/__tests__/**
+**/*.test.tsx
+**/*.test.ts
+**/*.test.js
+**/*.test.jsx
+**/*.spec.tsx
+**/*.spec.ts
+**/*.spec.js
+**/*.spec.jsx
+
+# Test directories
+src/components/__tests__/
+src/pages/__tests__/
+src/utils/__tests__/
+src/hooks/__tests__/
+**/node_modules/.cache/
